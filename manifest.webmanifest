@@ -1,0 +1,39 @@
+{
+  "id": "/phonlinebiznes/",
+  "name": "PH Online Biz 2026: Complete Philippine Online Business Guide",
+  "short_name": "PH Biz 2026",
+  "description": "Offline-ready guide for Filipino founders: 2026 online business blueprints, DTI/BIR/BMBE compliance roadmap, and a peso profit and fee calculator.",
+  "lang": "en-PH",
+  "dir": "ltr",
+  "start_url": "/phonlinebiznes/index.html",
+  "scope": "/phonlinebiznes/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "any",
+  "background_color": "#0B1F4B",
+  "theme_color": "#0B1F4B",
+  "categories": ["business", "finance", "productivity", "education"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "icons/icon-72.png", "sizes": "72x72", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-96.png", "sizes": "96x96", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-128.png", "sizes": "128x128", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-144.png", "sizes": "144x144", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-152.png", "sizes": "152x152", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-384.png", "sizes": "384x384", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/screenshot-narrow.png", "sizes": "540x720", "type": "image/png", "form_factor": "narrow", "label": "Launch readiness dashboard and quick actions" },
+    { "src": "screenshots/screenshot-wide.png", "sizes": "1280x720", "type": "image/png", "form_factor": "wide", "label": "Business blueprints directory with sidebar navigation" }
+  ],
+  "shortcuts": [
+    { "name": "Profit calculator", "short_name": "Calculator", "description": "Peso profit and fee calculator", "url": "/phonlinebiznes/index.html#calculator", "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96", "type": "image/png" }] },
+    { "name": "Compliance roadmap", "short_name": "Compliance", "description": "DTI, permits, BIR and RA 11967 checklist", "url": "/phonlinebiznes/index.html#compliance", "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96", "type": "image/png" }] },
+    { "name": "Business blueprints", "short_name": "Blueprints", "description": "Browse 2026 online business ideas", "url": "/phonlinebiznes/index.html#blueprints", "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96", "type": "image/png" }] }
+  ]
+}
